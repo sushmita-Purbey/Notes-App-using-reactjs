@@ -84,7 +84,7 @@ const App = () => {
             return <div key={idx} className="flex justify-between flex-col items-start relative h-52 w-40 bg-cover pt-9 pb-4 px-4 rounded-xl text-black p-4 bg-[url('https://static.vecteezy.com/system/resources/thumbnails/010/793/873/small/a-lined-note-paper-covered-with-transparent-tape-on-a-yellow-background-with-a-white-checkered-pattern-free-png.png')]">
               <div>
                  <h3 className='leading-tight text-lg font-bold'>{elem.title}</h3>
-                 <p className='mt-3 leading-tight text-sm font-medium text-gray-500'>{elem.details}</p>
+                 <p className='mt-3 leading-tight text-sm font-semibold text-gray-400'>{elem.details}</p>
               </div>
               <button onClick={() => {
                 deleteNote(idx)
